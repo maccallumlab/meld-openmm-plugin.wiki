@@ -24,3 +24,4 @@ All of the methods that create restraints will return the *restraint index*, whi
 
 ## Groups
 
+Groups serve to combine restraints into multi-body collective restraints. The key feature of a group is that only a user selectable number, $n_active$ of restraints within the group are *active*. Only the active restraints contribute their forces and energies to the system. 
