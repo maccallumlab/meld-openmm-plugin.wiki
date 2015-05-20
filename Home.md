@@ -42,4 +42,36 @@ Each group must be part of a collection.
 
 ## A simple example
 
-   test
+```python
+import meldplugin as mp
+
+meldforce = mp.MeldForce()
+
+# add a few distance restraints
+# energy is linear < r1 or > r4
+# energy is quadratic between r1 and r2, and r3 and r4
+# energy is zero between r2 and r3
+r1 = mf.addDistanceRestraint(0,  # zero-based index of atom 1
+                             1,  # zero-based index of atom 2
+                             0,  # r1 in nm
+                             0.1,  # r2 in nm
+                             0.1,  # r3 in nm
+                             999.,   # r4 in nm
+                             1000.0  # force constant in kJ / mol / nm^2
+                            )
+r2 = mf.addDistanceRestraint(1, 2, 0, 0.1, 0.1, 999., 1000.0)
+r3 = mf.addDistanceRestraint(2, 3, 0, 0.1, 0.1, 999., 1000.0)
+
+# now add a group, that enforces the currently-lowest-energy restraint of the three
+g1 = mf.addGroup([r1, r2, r3],  # list of restraints
+                 1  # n_active
+                 )
+
+# now add a collection containing just that restraint
+mf.addCollection([g1],  # list of groups
+                 1  # n_active
+                )
+
+# now add the MeldForce to the system
+system.addForce(mf)
+```
