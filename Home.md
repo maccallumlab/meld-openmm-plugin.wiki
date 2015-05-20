@@ -39,3 +39,7 @@ When a group is created, the function returns the group index, which is used whe
 Collections are conceptually similar to groups, except they act at a higher level by combining groups rather than restraints. They provide an extra level of functionality that allows one to further "sculpt" the energy landscape.
 
 Each group must be part of a collection.
+
+## A simple example
+
+   test
