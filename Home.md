@@ -1,8 +1,8 @@
 # MELD OpenMM Plugin
 
-This plugin is primarily intended to support [MELD][https://github.com/maccallumlab/meld], which is a tool for integrative structural biology. However, it is possible to use the restraints provided in this plugin without using the full MELD package.
+This plugin is primarily intended to support [MELD](https://github.com/maccallumlab/meld), which is a tool for integrative structural biology. However, it is possible to use the restraints provided in this plugin without using the full MELD package.
 
-The full MELD package and the restraints in this plugin are described more fully [in this paper][http://www.pnas.org/content/early/2015/05/14/1506788112.abstract].
+The full MELD package and the restraints in this plugin are described more fully [in this paper](http://www.pnas.org/content/early/2015/05/14/1506788112.abstract).
 
 ## Basic Concepts
 
